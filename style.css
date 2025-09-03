@@ -1,0 +1,39 @@
+body {
+font-family: Verdana, sans-serif;
+line-height: 1.5;
+background-color: #f5f5f5;
+color: #111111;
+margin: 20px;
+}
+
+header, main, footer {
+margin-bottom: 20px;
+}
+
+a {
+color: #0055cc;
+text-decoration: none;
+}
+
+a:focus, button:focus, select:focus, input:focus {
+outline: 3px solid #ff6600;
+outline-offset: 2px;
+}
+
+button {
+background-color: #0077ff;
+color: white;
+padding: 10px 20px;
+border: none;
+cursor: pointer;
+}
+
+form label {
+display: block;
+margin-top: 10px;
+}
+
+form input, form select, form button {
+margin-bottom: 10px;
+padding: 8px;
+}

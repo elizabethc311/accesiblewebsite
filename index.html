@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Inclusive Web Page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Inclusive Web Design Example</h1>
+<nav role="navigation">
+<ul>
+<li><a href="#info-section">Info</a></li>
+<li><a href="#signup-section">Sign Up</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section id="info-section">
+<h2>Why Accessibility Matters</h2>
+<p>Accessible web design allows everyone, including people with disabilities, to access and enjoy online content.</p>
+<img src="accessibility-illustration.jpg" alt="Illustration showing diverse people using computers">
+</section>
+
+<section id="signup-section">
+<h2>Subscribe to Updates</h2>
+<form>
+<label for="fullname">Full Name:</label>
+<input type="text" id="fullname" name="fullname" aria-describedby="fullnameHelp">
+<small id="fullnameHelp">Enter your first and last name.</small>
+
+<label for="email">Email Address:</label>
+<input type="email" id="email" name="email" aria-describedby="emailHelp">
+<small id="emailHelp">We'll send updates to this email.</small>
+
+<label for="newsletter">Newsletter Preference:</label>
+<select id="newsletter" name="newsletter">
+<option value="daily">Daily</option>
+<option value="weekly">Weekly</option>
+<option value="monthly">Monthly</option>
+</select>
+
+<button type="submit">Subscribe</button>
+</form>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2025 Inclusive Web Page</p>
+</footer>
+</body>
+</html>
